@@ -3,7 +3,7 @@
 <p>A RESTful Todo CRUD API built using Node.js, Express, and MongoDB (Mongoose).</p>
 <p>This project supports full CRUD operations, pagination, filtering by status, and bulk inserts using modern ES6 syntax and async/await.</p>
 
-<h4>Features:</h4>
+<h3>Features:</h3>
 <ul>
     <li>Create, Read, Update, Delete todos</li>
     <li>Bulk insert todos</li>
@@ -15,14 +15,14 @@
     <li>Compatible with Mongoose 7+</li>
 </ul>
 
-<h4>Tech Stack:</h4>
+<h3>Tech Stack:</h3>
 <ul>
     <li>Express.js</li>
     <li>Mongoose</li>
     <li>ES6 Modules</li>
 </ul>
 
-<h4>Project Structure:</h4>
+<h3>Project Structure:</h3>
 src/
 ├── model/
 │   └── Todo.js
@@ -33,31 +33,29 @@ src/
 ├── app.js
 └── package.json
 
-<h4>Installation:</h4>
+<h3>Installation:</h3>
 
 Clone the repository:
 
 git clone https://github.com/your-username/todo-crud-api.git
 cd todo-crud-api
 
-<h4>Install dependencies:</h4>
+<h3>Install dependencies:</h3>
 
 npm install
 
-Start MongoDB
-Make sure MongoDB is running locally:
+Start MongoDB: Make sure MongoDB is running locally.
 
 mongodb://127.0.0.1:27017/todos
 
-
-<h4>Run the server:</h4>
+<h3>Run the server:</h3>
 npm start
 
-<h4>Server will run at:</h4>
+<h3>Server will run at:</h3>
 http://localhost:3000
 
-<h4>API Endpoints></h4>
-Create Todo
+<h3>API Endpoints:</h3>
+<em>Create Todo</em>
 POST /todo
 
 Body:
@@ -67,10 +65,10 @@ Body:
   "description": "Practice MongoDB with Express"
 }
 
-Create Multiple Todos
+<em>Create Multiple Todos</em>
 POST /todo/all
 
-Body:
+<em>Body:</em>
 
 [
   {
@@ -82,34 +80,46 @@ Body:
     "description": "Second task"
   }
 ]
+</br>
 
-Get All Todos
+<em>Get All Todos</em>
 GET /todo
 
-Pagination
+</br>
+
+<em>Pagination</em>
 GET /todo?page=1&limit=5
 
-Get Todo by ID
-GET /todo/:id
+</br>
 
-Get Todos by Status
-GET /todo/status/active
-GET /todo/status/inactive
+<em>Get Todo by ID</em>
+<ul>
+  <li>GET /todo/:id</li>
+  <li>Get Todos by Status</li>
+  <li>GET /todo/status/active</li>
+  <li>GET /todo/status/inactive</li>
+</ul>
 
-Update Todo
+</br>
+
+<em>Update Todo</em>
 PUT /todo/:id
 
-Body:
+<em>Body:</em>
 
 {
   "title": "Updated Title",
   "description": "Updated Description"
 }
 
-Delete Todo
+</br>
+
+<em>Delete Todo</em>
 DELETE /todo/:id
 
-Sample Response:
+</br>
+
+<em>Sample Response:</em>
 {
   "message": "Todo has been updated successfully!",
   "todo": {
@@ -121,7 +131,9 @@ Sample Response:
   }
 }
 
-Mongoose Schema:
+</br>
+
+<em>Mongoose Schema:</em>
 {
   title: String (required),
   description: String,
